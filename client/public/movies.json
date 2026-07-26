@@ -1,0 +1,1276 @@
+{
+  "genres": [
+    {
+      "id": 1,
+      "name": "Action"
+    },
+    {
+      "id": 2,
+      "name": "Comedy"
+    },
+    {
+      "id": 3,
+      "name": "Drama"
+    },
+    {
+      "id": 4,
+      "name": "Horror"
+    },
+    {
+      "id": 5,
+      "name": "Sci-Fi"
+    },
+    {
+      "id": 6,
+      "name": "Romance"
+    },
+    {
+      "id": 7,
+      "name": "Thriller"
+    },
+    {
+      "id": 8,
+      "name": "Animation"
+    },
+    {
+      "id": 9,
+      "name": "Adventure"
+    },
+    {
+      "id": 10,
+      "name": "Fantasy"
+    }
+  ],
+  "movies": [
+    {
+      "id": 101,
+      "title": "Can This Love Be Translated?",
+      "title_logo": "https://occ-0-6246-3647.1.nflxso.net/dnm/api/v6/2ptYsEYw_pb7wCAzK1M7E3ClXEI/AAAABc35OhjlIdy1uptVrDgQxTocqASwFqqSulcp36I-4z_zGX8w3jhSJDBsCVxKn8A81TIGnF_dfn2LVGivs2iDubTNPWqxqRWqXyaLl2hu8xcgbXjorl7bsH5-D03Zyl2libIfju9sm3vQb2k3aPuX8X2wZG-s4EBa5b7cuoucIrAijHh612lb.webp?r=70c",
+      "overview": "Cha Mu-hee and Joo Ho-jin cross paths in Tokyo, both hoping to leave the past behind. At a ramen shop, Mu-hee begs Ho-jin to translate her feelings.",
+      "poster_path": "https://occ-0-6246-3647.1.nflxso.net/dnm/api/v6/0Qzqdxw-HG1AiOKLWWPsFOUDA2E/AAAABWF-1i9HHjgcJPvHqtgdcVZ8m9fJN1fgX6VPvHG5e75TifrXzJ-kGOlatBwVnFNzyw7IJNCrb2m8iLizmDHnrR1ACdrCv0mzmRdc.jpg?r=be1",
+      "backdrop_path": "https://occ-0-6246-3647.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABdQLkUkb6vd8t0SbnI0WmVhP9qWChzdKBchANVuJpa_x2_wae7zayurYUWQDE-qhqLh_5J5gCRDceahJJrOFvOlvlXmOK_Lulsd0.webp?r=c49",
+      "release_date": "2026-01-16",
+      "vote_average": 8.4,
+      "runtime": 148,
+      "genre_ids": [
+        1,
+        9,
+        10
+      ],
+      "genres": [
+        {
+          "id": 3,
+          "name": "Drama"
+        },
+        {
+          "id": 9,
+          "name": "Adventure"
+        },
+        {
+          "id": 6,
+          "name": "Romance"
+        }
+      ],
+      "original_language": "EN",
+      "tagline": "Legends are born in fire.",
+      "cast": [
+        {
+          "id": 2001,
+          "name": "Kim Seon-ho",
+          "character": "Joo Ho-jin",
+          "profile_path": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTal7AJTXGszwc9Db8FkPsP0un5tEluEQ__pxnf-o33Lj3zryPSILy07vxO&s=10"
+        },
+        {
+          "id": 2002,
+          "name": "Go Youn-jung",
+          "character": "Cha Mu-hee",
+          "profile_path": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQofMrZaw9qITAfAHJRh-LjqPIsi_QS5sXOOtwe23fuNDMvy0oAP0NqPked&s=10"
+        },
+        {
+          "id": 2003,
+          "name": "Sota Fukushi",
+          "character": "Hiro Kurosawa",
+          "profile_path": "https://asianwiki.com/images/e/ed/Sota_Fukushi-1993-pr1.jpeg"
+        },
+        {
+          "id": 2004,
+          "name": "Lee E-dam",
+          "character": "Shin Ji-sun",
+          "profile_path": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCS1cdqoMN-MR36NASJsd-okSolRd0BiwwBFTkS7wRAIYQI3i-oCRjfUh0&s=10"
+        },
+        {
+          "id": 2005,
+          "name": "Choi Woo-sung",
+          "character": "Kim Yong-u",
+          "profile_path": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-sSP4sKekUtfOx9d7J6yB6aetF8J1k3g8QD7PGFbSQLmgpEVH5CqkRZk&s=10"
+        },
+        {
+          "id": 2006,
+          "name": "Baek Joo-hee",
+          "character": "Writer Cho",
+          "profile_path": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSw1XlTpdMKxLDiN45H0-w5B21DxU891izGI-pmyXde4w8JZs2SK7dsJgQ&s=10"
+        },
+        {
+          "id": 2007,
+          "name": "Kim Won-hae",
+          "character": "Kim Yeong-hwan",
+          "profile_path": "https://resizing.flixster.com/B4hhkqFgMCqIEgu5lAdXMRW8agQ=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/807558_v9_aa.jpg"
+        },
+        {
+          "id": 2008,
+          "name": "Im Chul-soo",
+          "character": "Kim Jeong-su",
+          "profile_path": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKqqRa8G82VPSBpWOWp2MchtG0HfEdUjC3C2uAySLxXmwJpJK0Kf6E_nA&s=10"
+        },
+        {
+          "id": 2009,
+          "name": "Kwak Min-gyu",
+          "character": "Park In-su",
+          "profile_path": "https://asianwiki.com/images/5/54/Kwak_Min-Gyu-1987-pr1.jpg"
+        },
+        {
+          "id": 2010,
+          "name": "Hyunri",
+          "character": "Nanami",
+          "profile_path": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRz1icdzTZhnmJfzML_GeTuGm4CI9VOyil0oosAPKz7lv9xiyXw-Y0wtdM&s=10"
+        }
+      ],
+      "similar": [
+        102,
+        110,
+        118
+      ]
+    },
+    {
+      "id": 102,
+      "title": "Alchemy of Souls",
+      "title_logo": "https://occ-0-6246-3647.1.nflxso.net/dnm/api/v6/2ptYsEYw_pb7wCAzK1M7E3ClXEI/AAAABSzEjLAyFhI0hfxNv7a9Y0mi__7STw1oyqlS-p1M_nzU3vjBO0TLJYmTvFH56Vthck6wghOkYhi4mgRHCXDgOD-VLpEnYoExlGDRHwZ3SBsp1D-XR2yBWJAaakf3_l0g206MyQuwlv715krNMRjhBJQKzwNjzsZxnuN6OEbmwFSxaX4vUUuW.webp?r=4ed",
+      "overview": "Set in the fictional nation of Daeho, this epic fantasy follows Nak-su, an elite assassin whose soul becomes trapped inside the weak body of a blind servant girl, Mu-deok. To regain her powers, she secretly becomes the master of Jang Uk, a young nobleman seeking to unlock his magical potential. Together, they defy destiny and fight a dangerous forbidden magic, falling in love along the way.",
+      "poster_path": "https://occ-0-6246-3647.1.nflxso.net/dnm/api/v6/0Qzqdxw-HG1AiOKLWWPsFOUDA2E/AAAABU4PuTOKgcHnEaGjAXfINK2QyIQS_SyV0PzPoCJW_np8g6p3BtlmvsuZC68nhWBX5rXmImY2lZb7QcdHZqc7GFjA21wg_wLmQw5k.jpg?r=1a1",
+      "backdrop_path": "https://occ-0-6246-3647.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABbNz_3iQgN1yiiVsTK1z9HbcZiCnyd2sT53PZoYhkb9VPF0RUbVrTwvSEdfHwJgvVyszr02I3D-iwm6TAHfYsKaV5cpp_ERwfM4U.webp?r=370",
+      "release_date": "2022-07-22",
+      "vote_average": 9.1,
+      "runtime": 156,
+      "genre_ids": [
+        5,
+        7,
+        1
+      ],
+      "genres": [
+        {
+          "id": 5,
+          "name": "Sci-Fi"
+        },
+        {
+          "id": 7,
+          "name": "Thriller"
+        },
+        {
+          "id": 1,
+          "name": "Action"
+        }
+      ],
+      "original_language": "EN",
+      "tagline": "Your memories are not your own.",
+      "cast": [
+        {
+          "id": 2011,
+          "name": "Lee Jae-wook",
+          "character": "Jang Uk",
+          "profile_path": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVrhBdGEHMOo8kCqtUQ-VWxiZ-rqT-7psgHiG3y_xWGXsWFYXEIhs5seBN&s=10"
+        },
+        {
+          "id": 2012,
+          "name": "Jung So-min",
+          "character": "Mu-deok / Jin Bu-yeon",
+          "profile_path": "https://m.media-amazon.com/images/M/MV5BNDFmNTMxMGEtNTIzNC00ZDUxLTgwZDUtMWY3MjJiYTEwMGE3XkEyXkFqcGc@._V1_.jpg"
+        },
+        {
+          "id": 2013,
+          "name": "Go Youn-jung",
+          "character": "Nak-su / Cho Yeong",
+          "profile_path": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9fKguxNGJBw9Fbt9Be8bbYZEzFcojUcNY9yUHbPq5ZQ&s=10"
+        },
+        {
+          "id": 2014,
+          "name": "Hwang Min-hyun",
+          "character": "Seo Yul",
+          "profile_path": "https://m.media-amazon.com/images/M/MV5BM2ZkOTUxYzEtODk4Zi00YjIzLWExNjctNGQwNTI4NGNkMGJjXkEyXkFqcGc@._V1_.jpg"
+        },
+        {
+          "id": 2015,
+          "name": "Shin Seung-ho",
+          "character": "Crown Prince Go Won",
+          "profile_path": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Shin_Seung-ho_in_July_2025.png"
+        },
+        {
+          "id": 2016,
+          "name": "Yoo Jun-sang",
+          "character": "Park Jin",
+          "profile_path": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWkcfXwaQgpbZO7rUXtkC4nI_XcP5D9FaUenotkzPeuvQ-uH99-W2VCpX5&s=10"
+        },
+        {
+          "id": 2017,
+          "name": "Oh Na-ra",
+          "character": "Kim Do-joo",
+          "profile_path": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTJ1M3Z3-LrRnfO6DY16vLPBs5yTP7GEJbpLonM02-2-eRv4361LYSngk&s=10"
+        },
+        {
+          "id": 2018,
+          "name": "Yoo In-soo",
+          "character": "Park Dang-gu",
+          "profile_path": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8myY4hXKRwXESlUXZneYpwiI-h1KsmvY8HvlMJE1ZGA&s"
+        },
+        {
+          "id": 2019,
+          "name": "Arin",
+          "character": "Jin Cho-yeon",
+          "profile_path": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOAhem74hvrNz5DJGGCG2Yxfv0F68x7fqr7th0b_B9seFkuT2QYjsoky4&s=10"
+        },
+        {
+          "id": 2020,
+          "name": "Jo Jae-yoon",
+          "character": "Jin Mu",
+          "profile_path": "https://m.media-amazon.com/images/M/MV5BNGU2YjVmNjAtZjJiNS00MGE5LWIwMWItMGE3YmQ3M2JhZjZhXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+        }
+      ],
+      "similar": [
+        101,
+        105,
+        115
+      ]
+    },
+    {
+      "id": 103,
+      "title": "Spider-Man: Homecoming",
+      "title_logo": "https://occ-0-6246-3647.1.nflxso.net/dnm/api/v6/tx1O544a9T7n8Z_G12qaboulQQE/AAAABRntxFf90OJQTJh0d3bZ773-5g0jBQgQVg9Bmn8Phdl_Jf7ikBQGdLH_9nOjp6pyjClzbjSzDWfWw-lZzBG4vmZOfqH24em_OZxoyywznfc.webp?r=50f",
+      "overview": "When a retired comedian discovers his old jokes are being used by an AI stand-up bot, he goes on a hilarious road trip with his granddaughter to prove that real humor comes from the heart. A feel-good comedy for all ages.",
+      "poster_path": "https://occ-0-6246-3647.1.nflxso.net/dnm/api/v6/0Qzqdxw-HG1AiOKLWWPsFOUDA2E/AAAABXY2A_MEKJ0y6P7KRl3YV_9B_eZRLkKr6F1hH76EI7QPXHj-z2rV16e7P-6N4OWGIY6YkzYZj3srwvXD5aYS9uXeMu_fultGFhNI.webp?r=7c0",
+      "backdrop_path": "https://occ-0-6246-3647.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABeOOCVWzIVm1473MoIcSEtNQ0FhWTiF_M2VfjtvFwV7SZkeyy4HHmCn_LKdqLrDBXdSM_q5Gszf8SMPLqEkOSO3mbODsVcVDd2yr.webp?r=c78",
+      "release_date": "2024-01-10",
+      "vote_average": 7.8,
+      "runtime": 112,
+      "genre_ids": [
+        2,
+        3
+      ],
+      "genres": [
+        {
+          "id": 2,
+          "name": "Comedy"
+        },
+        {
+          "id": 3,
+          "name": "Drama"
+        }
+      ],
+      "original_language": "EN",
+      "tagline": "Laughter never gets old.",
+      "cast": [
+        {
+          "id": 2021,
+          "name": "Tom Holland",
+          "character": "Peter Parker / Spider-Man",
+          "profile_path": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwpM8sgfu1-hCKwdpzoZMnoDv5lQpzhpYuMZmTWO4E1w&s=10"
+        },
+        {
+          "id": 2022,
+          "name": "Michael Keaton",
+          "character": "Adrian Toomes / Vulture",
+          "profile_path": "https://m.media-amazon.com/images/M/MV5BMTRlODM4M2QtOTUxMy00Y2NhLTk0ZWMtZGFjYWM2MTdmMzA0XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+        },
+        {
+          "id": 2023,
+          "name": "Robert Downey Jr.",
+          "character": "Tony Stark / Iron Man",
+          "profile_path": "https://m.media-amazon.com/images/M/MV5BNzg1MTUyNDYxOF5BMl5BanBnXkFtZTgwNTQ4MTE2MjE@._V1_.jpg"
+        },
+        {
+          "id": 2024,
+          "name": "Marisa Tomei",
+          "character": "May Parker (Aunt May)",
+          "profile_path": "https://m.media-amazon.com/images/M/MV5BZTJiNTYxMGYtYzM5OS00N2EzLTk0NDktZjkwZGIyMzlmYWU2XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+        },
+        {
+          "id": 2025,
+          "name": "Zendaya",
+          "character": "Michelle 'MJ' Jones",
+          "profile_path": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaJAp9ZlP_YgDwmb-ogZLK3NdFv-bSFUXS0iHnKPGY0w&s=10"
+        },
+        {
+          "id": 2026,
+          "name": "Jacob Batalon",
+          "character": "Ned Leeds",
+          "profile_path": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9rzMSQv8Ljxj4JbVZXAa6XuZ5K0_0L59xiEbOfOqIls3clqXhahCF9Oc&s=10"
+        },
+        {
+          "id": 2027,
+          "name": "Laura Harrier",
+          "character": "Liz Toomes",
+          "profile_path": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWnfj6idBesGj_bZtYS5ogaPeGIFD9hAR20xYOoSj6zQ&s=10"
+        },
+        {
+          "id": 2028,
+          "name": "Jon Favreau",
+          "character": "Happy Hogan",
+          "profile_path": "https://m.media-amazon.com/images/M/MV5BNzBiZGI5MmMtOWEzYi00ZDgwLTg4MGEtOTBjMmE1Y2ZiNDg5XkEyXkFqcGc@._V1_.jpg"
+        },
+        {
+          "id": 2029,
+          "name": "Tony Revolori",
+          "character": "Flash Thompson",
+          "profile_path": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKpRrSFr4mtZ2dbSgre15oTApUUX4YDmXVnT1yWyID3M76SvRQ9wKjGt0&s=10"
+        },
+        {
+          "id": 2030,
+          "name": "Donald Glover",
+          "character": "Aaron Davis",
+          "profile_path": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrcqijuYI9lFD5diQZ-FacTFKuxA313ZWvjKkzLkR-2lg1PZw4ZjbdeSY&s=10"
+        }
+      ],
+      "similar": [
+        108,
+        113,
+        117
+      ]
+    },
+    {
+      "id": 104,
+      "title": "Animal",
+      "title_logo": "https://occ-0-6246-3647.1.nflxso.net/dnm/api/v6/2ptYsEYw_pb7wCAzK1M7E3ClXEI/AAAABW6tZjeCP6jGlUsZaf7On3MonAu6jDw_cSF0r8jxh6gO8eKiM_pv0YjBEm_IvHmDjsHqar4IemCaqse1eoHUoG2EIJQ1dfog2uzIf45qHs0.webp?r=c8b",
+      "overview": "A family moves into a restored Victorian mansion only to discover that the walls hold the memories of every person who ever lived there. When the whispers start calling their daughter by name, terror takes a deeply personal turn.",
+      "poster_path": "https://occ-0-6246-3647.1.nflxso.net/dnm/api/v6/0Qzqdxw-HG1AiOKLWWPsFOUDA2E/AAAABRUSHI0kxVyZ42EKQeVNB6--Zuk1ZRvL7mLBhV3FRDGE-v_Xoc60sufzlWSFIVGoW1E0vqqHo70krYDvMiuoePnI9c7mWuT5MOG8.webp?r=871",
+      "backdrop_path": "https://occ-0-6246-3647.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABQ5gus4D5XE1FuN_1Cd5SiDFhlfjEqJbKKkRomhlp6Wri4jmOhy4VVEaFB5uPL1lv3qp_TRA_eYHYGd9vHRNMn1s0ezrKoNDEoos.webp?r=36c",
+      "release_date": "2024-10-31",
+      "vote_average": 7.2,
+      "runtime": 118,
+      "genre_ids": [
+        4,
+        7
+      ],
+      "genres": [
+        {
+          "id": 4,
+          "name": "Horror"
+        },
+        {
+          "id": 7,
+          "name": "Thriller"
+        }
+      ],
+      "original_language": "EN",
+      "tagline": "Some houses remember everything.",
+      "cast": [
+        {
+          "id": 1031,
+          "name": "Sarah Lin",
+          "character": "Claire",
+          "profile_path": "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=185&h=185&fit=crop"
+        },
+        {
+          "id": 1032,
+          "name": "David Cruz",
+          "character": "Mark",
+          "profile_path": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=185&h=185&fit=crop"
+        },
+        {
+          "id": 1033,
+          "name": "Lily Rose",
+          "character": "Emma",
+          "profile_path": "https://images.unsplash.com/photo-1517841905240-472988babdf9?w=185&h=185&fit=crop"
+        }
+      ],
+      "similar": [
+        109,
+        114,
+        120
+      ]
+    },
+    {
+      "id": 105,
+      "title": "Boyfriend on Demand",
+      "title_logo": "https://occ-0-6246-3647.1.nflxso.net/dnm/api/v6/tx1O544a9T7n8Z_G12qaboulQQE/AAAABYSmDgkGeBfwBqfPOvg2Um3OWjW4y_W9VsrDWeMcmuRI-dT5ygadlpG9yTopr59rIbzIIFhGLjivCabxzUJgQKZlh1EERT1zc7M-0tMOCoc.webp?r=34d",
+      "overview": "The first crewed mission to Mars goes catastrophically wrong when astronauts discover an ancient structure buried beneath the surface. What they find inside will change humanity's understanding of the universe forever.",
+      "poster_path": "https://occ-0-6246-3647.1.nflxso.net/dnm/api/v6/0Qzqdxw-HG1AiOKLWWPsFOUDA2E/AAAABZ1EM24qma9kyHWxhvJmkMnVpItVQInShNU_ZAER2Jfi3PCXr3vEYFb1C72RTomtmGrwXh86YuL9zKULDVoL333_bTY04G6IW2Wc.jpg?r=287",
+      "backdrop_path": "https://occ-0-6246-3647.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABUO3FNFyWTVKmXZtbh3vy0waLchW7ycb71ydOObuUk1gZaRY1WIaqR7q8U3CBCKz1tRJEJjZVcXr2kBtS3rp3M6_s8phD_7fwC11.webp?r=620",
+      "release_date": "2024-06-28",
+      "vote_average": 8.9,
+      "runtime": 165,
+      "genre_ids": [
+        5,
+        9,
+        3
+      ],
+      "genres": [
+        {
+          "id": 5,
+          "name": "Sci-Fi"
+        },
+        {
+          "id": 9,
+          "name": "Adventure"
+        },
+        {
+          "id": 3,
+          "name": "Drama"
+        }
+      ],
+      "original_language": "EN",
+      "tagline": "We were never alone.",
+      "cast": [
+        {
+          "id": 1013,
+          "name": "Michael Torres",
+          "character": "Commander Ryan",
+          "profile_path": "https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?w=185&h=185&fit=crop"
+        },
+        {
+          "id": 1014,
+          "name": "Nisha Kapoor",
+          "character": "Dr. Ananya",
+          "profile_path": "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=185&h=185&fit=crop"
+        },
+        {
+          "id": 1001,
+          "name": "Arjun Mehta",
+          "character": "Pilot Raj",
+          "profile_path": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=185&h=185&fit=crop"
+        }
+      ],
+      "similar": [
+        102,
+        115,
+        101
+      ]
+    },
+    {
+      "id": 106,
+      "title": "Spooky in Love",
+      "title_logo": "https://occ-0-6246-3647.1.nflxso.net/dnm/api/v6/tx1O544a9T7n8Z_G12qaboulQQE/AAAABfKM2_InDee21QdSNJqam42FdD5dLjE47IMUlFJWIfSWGX3tZBOJW-_WDpLgKwhfXJq2PpSdm3c4pd135zOXXzB3NbUiMGLo72FPoycUMHw.webp?r=9f7",
+      "overview": "A classical violinist from Mumbai and a jazz guitarist from New Orleans discover their music connects across continents through a mysterious old record. A beautiful love story told through the universal language of music.",
+      "poster_path": "https://occ-0-6246-3647.1.nflxso.net/dnm/api/v6/0Qzqdxw-HG1AiOKLWWPsFOUDA2E/AAAABU7l5IQ1q_QDU6VTCU37bWh5rtjxjA82y0ABSKBQS25XpRdrxsDLK--IvlZ04nt_SFkCOvpGkEwQUd4DWM4sZoIvFbrCOg84BsTU6r1z_fBxCooeFbVd9YBWIGSmdnZJq8fsLJ4EVTZZU5E6voyh4XfJXxk61dpgBd4y2VP3X_39CcYGayYnIM29kiNWqRIMduwEXzjvSiY9NdKdfwShqyesSCzvuVLtznRFPmPtvQEj_0E5Ekk69eGFEQOD8QdIunQMdtPKLcKEYPd82Ee_IfT-iBVl7-kMSNpKCJ2Cu-vJ3AHhjj9O4s8nt5XxL22VgwKjEi42x04zjd55qH71QOxBQnc5UbzvZxDoRQ.jpg?r=44b",
+      "backdrop_path": "https://occ-0-6246-3647.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABSow8fh2wD8qG4u0mMgiqBWL8TwYtIuIAG8Pm3dA5qAmNecX3DE1en4K3rZsF8HSMjuVkf4BpRC26owTj8apkYmBCB_6Enm2hUVb.webp?r=69f",
+      "release_date": "2024-02-14",
+      "vote_average": 8.0,
+      "runtime": 128,
+      "genre_ids": [
+        6,
+        3
+      ],
+      "genres": [
+        {
+          "id": 6,
+          "name": "Romance"
+        },
+        {
+          "id": 3,
+          "name": "Drama"
+        }
+      ],
+      "original_language": "EN",
+      "tagline": "Love has its own melody.",
+      "cast": [
+        {
+          "id": 2031,
+          "name": "Park Eun-bin",
+          "character": "Cheon Yeo-ri",
+          "profile_path": "https://m.media-amazon.com/images/M/MV5BNTUxNzA5NDgtOGRhMC00ZWNiLTkxYTQtYjdjZTI2NGFjNmYyXkEyXkFqcGc@._V1_.jpg"
+        },
+        {
+          "id": 2032,
+          "name": "Yang Se-jong",
+          "character": "Ma Gang-wook",
+          "profile_path": "https://facebook.com"
+        },
+        {
+          "id": 2033,
+          "name": "Ong Seong-wu",
+          "character": "Kang Min-hwan",
+          "profile_path": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_ucPvqHmE1DbdvdhspoF7XwJPOM_OnV66L6m--0A4xg&s"
+        },
+        {
+          "id": 2034,
+          "name": "Jo Hye-joo",
+          "character": "Cheon Ha-ri",
+          "profile_path": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSS3MjHg1_isFu5xiP9IsT1MgriySSyzFAk2pm6qfotUiv1ZE6Shw7HjTk&s=10"
+        },
+        {
+          "id": 2035,
+          "name": "Kim Do-wan",
+          "character": "Park Seung-jae",
+          "profile_path": "https://m.media-amazon.com/images/M/MV5BZGZkYmM0YjQtMTgwMy00NzRmLWE0Y2MtYjIzMjAxYWI4ZGZjXkEyXkFqcGc@._V1_.jpg"
+        }
+      ],
+      "similar": [
+        103,
+        113,
+        117
+      ]
+    },
+    {
+      "id": 107,
+      "title": "When the Phone Rings",
+      "title_logo": "https://occ-0-6246-3647.1.nflxso.net/dnm/api/v6/tx1O544a9T7n8Z_G12qaboulQQE/AAAABVbpcCLluJ6bmqTU8uXB30bZvqS1sV5LJblMII2tKI6TWn7TIp_E90J1LN3RhQBCYAGEwkkvx75S8UM4gJMBhFetXl70UMAVfZocdwJc-Fw.webp?r=5d1",
+      "overview": "When a rogue AI takes control of the world's nuclear arsenal, a disbanded black-ops team is reassembled for one final mission. But their biggest enemy might be among their own ranks. Non-stop action from start to finish.",
+      "poster_path": "https://occ-0-6246-3647.1.nflxso.net/dnm/api/v6/0Qzqdxw-HG1AiOKLWWPsFOUDA2E/AAAABRZSsD2Vip13bUskurtAWwNI1LHiG4ye2T8Gr1nzbzukL-gurco8IUPY4JBgyxi5cLhx91p9EnCCWXtUEmDqo1iiKkS83PjAH1Bp.jpg?r=6d2",
+      "backdrop_path": "https://occ-0-6246-3647.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABaBxZeBB26FIcfGLMvtoRAhhehpPdQpiU50albH-EaTn8L98AhLm6iZnERnwUyIg5U-KdFfmEWdPxZPcP77TtGvjO63XwDo9kbRq.webp?r=d2d",
+      "release_date": "2024-05-17",
+      "vote_average": 7.6,
+      "runtime": 134,
+      "genre_ids": [
+        1,
+        7,
+        5
+      ],
+      "genres": [
+        {
+          "id": 1,
+          "name": "Action"
+        },
+        {
+          "id": 7,
+          "name": "Thriller"
+        },
+        {
+          "id": 5,
+          "name": "Sci-Fi"
+        }
+      ],
+      "original_language": "EN",
+      "tagline": "Trust no one. Survive everything.",
+      "cast": [
+        {
+          "id": 2036,
+          "name": "Yoo Yeon-seok",
+          "character": "Baek Sa-eon",
+          "profile_path": "https://images.lifestyleasia.com/wp-content/uploads/sites/3/2024/12/23184444/Untitled-design-2024-12-23T140651.327.jpg"
+        },
+        {
+          "id": 2037,
+          "name": "Chae Soo-bin",
+          "character": "Hong Hee-joo",
+          "profile_path": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbhQ3cNHavRk_XwHpk3V4aMjjHlrLNLLCuRzfWBOyTGlW0w-ftWJsr_kA&s=10"
+        },
+        {
+          "id": 2038,
+          "name": "Heo Nam-jun",
+          "character": "Ji Sang-woo",
+          "profile_path": "https://i.mydramalist.com/3o7wNe_5c.jpg"
+        },
+        {
+          "id": 2039,
+          "name": "Jang Gyu-ri",
+          "character": "Na Yoo-ri",
+          "profile_path": "https://i.mydramalist.com/kA7r7w_5c.jpg"
+        },
+        {
+          "id": 2040,
+          "name": "Han Jae-yi",
+          "character": "Hong In-ah",
+          "profile_path": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRjyfV0RZMic5AeaO-vlZVPLyf8dDN8gHGOKAHNT9eV4eYw3YWHfHw7mRQ&s=10"
+        },
+        {
+          "id": 2041,
+          "name": "Im Chul-soo",
+          "character": "Kang Yeong-woo",
+          "profile_path": "https://i.mydramalist.com/RJRZof.jpg"
+        }
+      ],
+      "similar": [
+        101,
+        110,
+        118
+      ]
+    },
+    {
+      "id": 108,
+      "title": "ONE PIECE",
+      "title_logo" :"https://occ-0-6246-3647.1.nflxso.net/dnm/api/v6/tx1O544a9T7n8Z_G12qaboulQQE/AAAABYdXDS8P3O54HDNEwXt6GD1ozh-fsgFzNOlY34SIdwI6uFNwohAZR2ljMN6bVI2HHxgjw6ZiuV9-tNM4AcZ8vtFIo0ariO-bEgNMWuaONDo.webp?r=5c2",
+      "overview": "Three college roommates start a chai stall to pay rent, accidentally become viral food influencers, and hilariously navigate fame, friendships, and finding themselves. A desi comedy that hits close to home.",
+      "poster_path": "https://occ-0-6246-3647.1.nflxso.net/dnm/api/v6/0Qzqdxw-HG1AiOKLWWPsFOUDA2E/AAAABfJMS94R6uCA0XWT41jagEYcqCie9fjswk2PLpRO5iZ-kWe0Kly3cIdHa9IVQx9UXA8S05vEnL3bs596MHWiuL2vLMT9bz3KLrwY.jpg?r=70d",
+      "backdrop_path": "https://occ-0-6246-3647.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABWH1T9P_dMDaOMCBA8w4bS8Kb5My7SGXS6xF1oXiZMqEwq-fkJnxjc5cxJAEdZaCppbdjP-iXwzU6nV1Pk7gc4Ee0CzWmKdwG8G0.webp?r=0d9",
+      "release_date": "2024-04-05",
+      "vote_average": 7.5,
+      "runtime": 105,
+      "genre_ids": [
+        2
+      ],
+      "genres": [
+        {
+          "id": 2,
+          "name": "Comedy"
+        }
+      ],
+      "original_language": "HI",
+      "tagline": "Bhai, viral ho gaye!",
+      "cast": [
+        {
+          "id": 1017,
+          "name": "Vikram Joshi",
+          "character": "Bunty",
+          "profile_path": "https://images.unsplash.com/photo-1521119989659-a83eee488004?w=185&h=185&fit=crop"
+        },
+        {
+          "id": 1018,
+          "name": "Sneha Verma",
+          "character": "Ritu",
+          "profile_path": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=185&h=185&fit=crop"
+        },
+        {
+          "id": 1019,
+          "name": "Amit Trivedi",
+          "character": "Chotu",
+          "profile_path": "https://images.unsplash.com/photo-1463453091185-61582044d556?w=185&h=185&fit=crop"
+        }
+      ],
+      "similar": [
+        103,
+        113,
+        117
+      ]
+    },
+    {
+      "id": 109,
+      "title": "The Hollow Man",
+      "title_logo" : "https://occ-0-6246-3647.1.nflxso.net/dnm/api/v6/tx1O544a9T7n8Z_G12qaboulQQE/AAAABdr638FB7EN-PCLZT8fVhvkMr1i8w0rkvfhOEmuiXukXz16t126j-CYgel8efi4KzkbxuuLEYQqvHDE9PtNxB0YLBeNBZ6L8pCbYaIquAlw.webp?r=2fb",
+      "overview": "A forensic psychologist is assigned to interview a serial killer who claims he can see the future. As the sessions progress, the doctor realizes the killer's predictions are coming true one by one.",
+      "poster_path": "https://occ-0-6246-3647.1.nflxso.net/dnm/api/v6/0Qzqdxw-HG1AiOKLWWPsFOUDA2E/AAAABYUNkIw_Bs--JAW_VXSgsU1ctQMnJe84FKn-azFxo9hhVG7Ix-ZLI5zXfEkXe3aLLAtlcP4TIRw5AspSVM4eUj0cyRQ7t4PcGzwf.webp?r=b10",
+      "backdrop_path": "https://occ-0-6246-3647.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABa16TlaKtwPX73mAbKMwYcyoAL310kBonM6KiZqLJ-f6XFB9vzHJp9Dp6sh29oRD06FOi3b4Yy7scFR7ZA6g_zF4SbYw4g7sxjMK.webp?r=688",
+      "release_date": "2024-09-13",
+      "vote_average": 8.3,
+      "runtime": 140,
+      "genre_ids": [
+        7,
+        4,
+        3
+      ],
+      "genres": [
+        {
+          "id": 7,
+          "name": "Thriller"
+        },
+        {
+          "id": 4,
+          "name": "Horror"
+        },
+        {
+          "id": 3,
+          "name": "Drama"
+        }
+      ],
+      "original_language": "EN",
+      "tagline": "He sees what's coming. Can you?",
+      "cast": [
+        {
+          "id": 1011,
+          "name": "David Cruz",
+          "character": "Dr. Nathan Cole",
+          "profile_path": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=185&h=185&fit=crop"
+        },
+        {
+          "id": 1020,
+          "name": "Viktor Alexei",
+          "character": "The Prophet",
+          "profile_path": "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=185&h=185&fit=crop"
+        }
+      ],
+      "similar": [
+        104,
+        114,
+        120
+      ]
+    },
+    {
+      "id": 110,
+      "title": "Teach You a Lesson",
+      "title_logo" : "https://occ-0-6246-3647.1.nflxso.net/dnm/api/v6/tx1O544a9T7n8Z_G12qaboulQQE/AAAABd0kTKe7mmwA5d5fHlNwebdPTKsxl6-8SvOGSUmaluNGGFpvqk49huuSOZmxOgSezU994tzfhhLDnG6bJ4xHUygxX05vkXEk5ProZfoR_qw.webp?r=8a7",
+      "overview": "An orphaned blacksmith's apprentice discovers she is the last Dragonkeeper when a wounded dragon crash-lands in her village. Together they must stop a dark sorcerer from enslaving all remaining dragons.",
+      "poster_path": "https://occ-0-6246-3647.1.nflxso.net/dnm/api/v6/0Qzqdxw-HG1AiOKLWWPsFOUDA2E/AAAABSPsTxUnIZlEly1DgSw0r3XjMH7uC7rzViSUdwfk5KHmnO1TmqDCZtM848aywIHSTyEbBL9LnwgP6voQ-ZioGapJ8FPKfmcwWot5h7iFi6bUw-3Oc0UZ4MGy5bPfsomI_9MWVK4H2ZlrDHP1mA.jpg?r=b3b",
+      "backdrop_path": "https://occ-0-6246-3647.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABbxf3AEj7JJ7Cbgyah2wpG2cLs1J8SaGHHG7ABVWRYvIu9nnxbFfqPqyriwF4rdehDnA9qSlDYgSgNq-23HuF7rEK-vQWZKdbvXr.webp?r=bef",
+      "release_date": "2024-12-20",
+      "vote_average": 8.7,
+      "runtime": 152,
+      "genre_ids": [
+        10,
+        9,
+        1
+      ],
+      "genres": [
+        {
+          "id": 10,
+          "name": "Fantasy"
+        },
+        {
+          "id": 9,
+          "name": "Adventure"
+        },
+        {
+          "id": 1,
+          "name": "Action"
+        }
+      ],
+      "original_language": "EN",
+      "tagline": "Fire runs in her blood.",
+      "cast": [
+        {
+          "id": 1012,
+          "name": "Lily Rose",
+          "character": "Sera",
+          "profile_path": "https://images.unsplash.com/photo-1517841905240-472988babdf9?w=185&h=185&fit=crop"
+        },
+        {
+          "id": 1003,
+          "name": "James Parker",
+          "character": "Dark Mage Krovus",
+          "profile_path": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=185&h=185&fit=crop"
+        },
+        {
+          "id": 1002,
+          "name": "Priya Sharma",
+          "character": "Queen Lyra",
+          "profile_path": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=185&h=185&fit=crop"
+        }
+      ],
+      "similar": [
+        101,
+        118,
+        105
+      ]
+    },
+    {
+      "id": 111,
+      "title": "Demon Slayer: Kimetsu no Yaiba",
+      "title_logo" :"https://occ-0-6246-3647.1.nflxso.net/dnm/api/v6/tx1O544a9T7n8Z_G12qaboulQQE/AAAABbM8Xw8tL5bbfSS_VjdxdVkzLPT6b6T2lxeeGV0HeQRnLa5jb4NdkJwGxisiLIRaD3fR2kIa0EWfvvi9JYq0IdgNKM1wTtPOk59NvMdo2o8.webp?r=2ea",
+      "overview": "When a glitch traps five gamers inside their favorite MMORPG, they must defeat the final boss to escape. But the game's AI has become self-aware and doesn't want them to leave. A colorful animated adventure.",
+      "poster_path": "https://occ-0-6246-3647.1.nflxso.net/dnm/api/v6/0Qzqdxw-HG1AiOKLWWPsFOUDA2E/AAAABWjHhak0oEIRd4RBQjWgBv6YCHb5s-QSHP0YeJs5Vg1BCo6CspVMT86Aykoln3HoK2ZNirE8qTG9CGNzg09i5Hgln5ZP9Ij5HsRy.webp?r=ff8",
+      "backdrop_path": "https://occ-0-6246-3647.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABfOxlKiZslpFq6vx9m3dClLD7z_dErMlUoPTO0HxiuOkSBeFIyg6JC1SwCnBn_bvPdJPAKUuXXjhxdUoT5f7CRRPsUqiegXERclY.webp?r=8a9",
+      "release_date": "2024-08-02",
+      "vote_average": 8.1,
+      "runtime": 98,
+      "genre_ids": [
+        8,
+        9,
+        2
+      ],
+      "genres": [
+        {
+          "id": 8,
+          "name": "Animation"
+        },
+        {
+          "id": 9,
+          "name": "Adventure"
+        },
+        {
+          "id": 2,
+          "name": "Comedy"
+        }
+      ],
+      "original_language": "EN",
+      "tagline": "Game over is not an option.",
+      "cast": [
+        {
+          "id": 1017,
+          "name": "Vikram Joshi",
+          "character": "Blaze (voice)",
+          "profile_path": "https://images.unsplash.com/photo-1521119989659-a83eee488004?w=185&h=185&fit=crop"
+        },
+        {
+          "id": 1009,
+          "name": "Aisha Patel",
+          "character": "Nova (voice)",
+          "profile_path": "https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=185&h=185&fit=crop"
+        }
+      ],
+      "similar": [
+        116,
+        103,
+        108
+      ]
+    },
+    {
+      "id": 112,
+      "title": "Jujutsu Kaisen",
+      "title_logo" : "https://occ-0-6246-3647.1.nflxso.net/dnm/api/v6/tx1O544a9T7n8Z_G12qaboulQQE/AAAABWBeSjN2sOSnzPMoUDfP7Qtbx3xj5pur4HZyU77kRPH7awAQAFjnRJCvqM9jRkeIGVkB9Gzuhauo9ZLqeGVqOlUObMhy3UO5x6sFco-h65I.webp?r=810",
+      "overview": "A tech startup CEO returns to her small hometown for her sister's wedding and faces culture clashes, family secrets, and an unexpected reunion with her college love. Heartwarming and hilarious.",
+      "poster_path": "https://occ-0-6246-3647.1.nflxso.net/dnm/api/v6/0Qzqdxw-HG1AiOKLWWPsFOUDA2E/AAAABc7IOu1dG7TZ4-89g_ro0TLKwQBCt60IAQNAOwHJtuBQrkQ7M7KdJk7hyU_SvDXUSLZn3SNaIKCGAdkkFqVk7juaeuWTFZ57bOJn.webp?r=ebe",
+      "backdrop_path": "https://occ-0-6246-3647.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABWJir5fyIHiAZBOfzeenfcpRqkZtvUt9xTKDiLPCoLSnbETbZCvWEXPu6RZgtLLWk3pZeOSjymXQNJkyTycJ2QGt-6JiEPjt76Jy.webp?r=baf",
+      "release_date": "2024-11-08",
+      "vote_average": 7.9,
+      "runtime": 132,
+      "genre_ids": [
+        6,
+        2,
+        3
+      ],
+      "genres": [
+        {
+          "id": 6,
+          "name": "Romance"
+        },
+        {
+          "id": 2,
+          "name": "Comedy"
+        },
+        {
+          "id": 3,
+          "name": "Drama"
+        }
+      ],
+      "original_language": "HI",
+      "tagline": "Some traditions are worth updating.",
+      "cast": [
+        {
+          "id": 1018,
+          "name": "Sneha Verma",
+          "character": "Ananya",
+          "profile_path": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=185&h=185&fit=crop"
+        },
+        {
+          "id": 1006,
+          "name": "Rohan Das",
+          "character": "Kabir",
+          "profile_path": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=185&h=185&fit=crop"
+        },
+        {
+          "id": 1015,
+          "name": "Kavya Nair",
+          "character": "Dadi",
+          "profile_path": "https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?w=185&h=185&fit=crop"
+        }
+      ],
+      "similar": [
+        106,
+        108,
+        103
+      ]
+    },
+    {
+      "id": 113,
+      "title": "The East Palace",
+      "title_logo": "https://occ-0-6246-3647.1.nflxso.net/dnm/api/v6/2ptYsEYw_pb7wCAzK1M7E3ClXEI/AAAABRC8ArQlNEzhF_MEmWP-PPK0XncwkuhD_PcoDgOIhdIjJYisLnmcf-WZzwD-IvUh0zmQluKV9HrmPkgq1za3ptvgklBlNca3rFSyfCuGRmFr5i0yRDJfjTWmDQXOKwY7QZnlHp03s2ScXcbjOcyUJDglcLDP3aJuEWEotNM1bdZRGMS_a8Wo.webp?r=00e",
+      "overview": "A food delivery rider in Delhi gets one night to deliver a mysterious package across the city for ten lakh rupees. What starts as easy money becomes a wild chase involving gangsters, cops, and a runaway bride.",
+      "poster_path": "https://occ-0-6246-3647.1.nflxso.net/dnm/api/v6/0Qzqdxw-HG1AiOKLWWPsFOUDA2E/AAAABRbVzjOdXHRi6M0bFfDaBWvuT8tRX5siEdS7Q5wW0vT_kPxWHUupsHk2rY5YLcmF30GatVSMyDFJzIU0o2cpKNltBWt6Hsn2KIo7510KuD7jsdVOcpUWcxyIlhtn55a-JjcV1LyCYQJcriwgJ7KFSDfErq92NGeT3MgylHPkegqL1-mIRIhaRspsEpT5JyZjGwcUt9XGDwY2eIwZJ-zhLg.jpg?r=747",
+      "backdrop_path": "https://occ-0-6246-3647.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABZqtDrEwGlkaCkDS767g8CKfKzOHF162n92qZGG4HWWy6Pl6jMSYTo2SQpeHC7FVA5XY5BPQwOWxDts0FHKf8n8G1O9725ilmb61.webp?r=90b",
+      "release_date": "2024-03-29",
+      "vote_average": 8.2,
+      "runtime": 116,
+      "genre_ids": [
+        1,
+        2,
+        7
+      ],
+      "genres": [
+        {
+          "id": 1,
+          "name": "Action"
+        },
+        {
+          "id": 2,
+          "name": "Comedy"
+        },
+        {
+          "id": 7,
+          "name": "Thriller"
+        }
+      ],
+      "original_language": "HI",
+      "tagline": "Ek raat. Ek package. Bahut mushkil.",
+      "cast": [
+        {
+          "id": 1019,
+          "name": "Amit Trivedi",
+          "character": "Raju",
+          "profile_path": "https://images.unsplash.com/photo-1463453091185-61582044d556?w=185&h=185&fit=crop"
+        },
+        {
+          "id": 1002,
+          "name": "Priya Sharma",
+          "character": "Simran",
+          "profile_path": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=185&h=185&fit=crop"
+        }
+      ],
+      "similar": [
+        107,
+        108,
+        118
+      ]
+    },
+    {
+      "id": 114,
+      "title": "Alice in Borderland",
+      "title_logo" : "https://occ-0-6246-3647.1.nflxso.net/dnm/api/v6/tx1O544a9T7n8Z_G12qaboulQQE/AAAABZTcRXSV7Pfzxlbarj0X1oN9U2QZy-hM_ASS6-Vlar5swEtfCCRpvVeV9b4GBn8QOyoRk_BCu8Ffwya9NwQS7Ke6JGYSTnBK19BsBHM6k90.webp?r=8ee",
+      "overview": "In a near-future where sleep has been eradicated by a pill, one woman begins dreaming again. Her dreams reveal a conspiracy that the sleepless society was designed to hide. A psychological sci-fi horror masterpiece.",
+      "poster_path": "https://occ-0-6246-3647.1.nflxso.net/dnm/api/v6/0Qzqdxw-HG1AiOKLWWPsFOUDA2E/AAAABcp1G94tYyXQyV142nU_P-GInKNTFyJYynsNJiaX6a9IC-JJYZ9ibw0r0TQz4df1J0TpudXNBkEkIoZI2s1ErNrDCjNvR0hOoFP1.jpg?r=bc4",
+      "backdrop_path": "https://occ-0-6246-3647.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABRnmbP5WRU5QxHcj4rvlj2_RsbNGNvLrLybDxRTgnS4JuKCWeJFbBQEbxlqkB3Go-ul8PvIulH-tf1oEPrr_xOMYsKL9d4opFqGB.webp?r=4c4",
+      "release_date": "2024-08-16",
+      "vote_average": 8.5,
+      "runtime": 138,
+      "genre_ids": [
+        5,
+        4,
+        7
+      ],
+      "genres": [
+        {
+          "id": 5,
+          "name": "Sci-Fi"
+        },
+        {
+          "id": 4,
+          "name": "Horror"
+        },
+        {
+          "id": 7,
+          "name": "Thriller"
+        }
+      ],
+      "original_language": "EN",
+      "tagline": "Close your eyes. See the truth.",
+      "cast": [
+        {
+          "id": 1007,
+          "name": "Elena Voss",
+          "character": "Dr. Ada Flynn",
+          "profile_path": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=185&h=185&fit=crop"
+        },
+        {
+          "id": 1020,
+          "name": "Viktor Alexei",
+          "character": "Minister Cross",
+          "profile_path": "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=185&h=185&fit=crop"
+        }
+      ],
+      "similar": [
+        102,
+        109,
+        104
+      ]
+    },
+    {
+      "id": 115,
+      "title": "My Hero Academia",
+      "title_logo" : "https://occ-0-6246-3647.1.nflxso.net/dnm/api/v6/2ptYsEYw_pb7wCAzK1M7E3ClXEI/AAAABYKxP0bRAYyHnywVfZ8ivhQuaShh_-HtRkRa2Lym_16etpsftPZi5p4toqOpNl7aAEA-YCrEvtJ4_iQyezQIjrpEp0g3p-Vqrss_TUo4dKU.webp?r=f3d",
+      "overview": "The crew of a malfunctioning space station must survive 72 hours of cascading system failures while a strange signal from deep space begins altering their perception of time. Gripping space thriller.",
+      "poster_path": "https://occ-0-6246-3647.1.nflxso.net/dnm/api/v6/0Qzqdxw-HG1AiOKLWWPsFOUDA2E/AAAABSZTlgC6QJofmankpFf1DywNIwb2xyrsaDwGwWYAAtz5qWoX9ZXvZR-fsKsATG9k5euKscX2He4F15_OuKMsx7tMnnnZUbxQkV50.webp?r=b9d",
+      "backdrop_path": "https://occ-0-6246-3647.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABTQ7z56akb4U3vHi9Ykin97O0YG51AyXpFlAwhbqmGQWdE-S_u6DybUJLaGoe3ASrfzFmAP8IKKBebEk7BXPJP6RBMn2BRSOjupU.webp?r=c37",
+      "release_date": "2024-04-12",
+      "vote_average": 8.6,
+      "runtime": 144,
+      "genre_ids": [
+        5,
+        7,
+        3
+      ],
+      "genres": [
+        {
+          "id": 5,
+          "name": "Sci-Fi"
+        },
+        {
+          "id": 7,
+          "name": "Thriller"
+        },
+        {
+          "id": 3,
+          "name": "Drama"
+        }
+      ],
+      "original_language": "EN",
+      "tagline": "In space, time is the enemy.",
+      "cast": [
+        {
+          "id": 1013,
+          "name": "Michael Torres",
+          "character": "Captain Webb",
+          "profile_path": "https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?w=185&h=185&fit=crop"
+        },
+        {
+          "id": 1014,
+          "name": "Nisha Kapoor",
+          "character": "Engineer Priya",
+          "profile_path": "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=185&h=185&fit=crop"
+        },
+        {
+          "id": 1010,
+          "name": "Sarah Lin",
+          "character": "Pilot Chen",
+          "profile_path": "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=185&h=185&fit=crop"
+        }
+      ],
+      "similar": [
+        105,
+        102,
+        114
+      ]
+    },
+    {
+      "id": 116,
+      "title": "Man of Steel",
+      "title_logo": "https://occ-0-6246-3647.1.nflxso.net/dnm/api/v6/tx1O544a9T7n8Z_G12qaboulQQE/AAAABYLX1ZUq4nsbkLKGkYTom-rcrDXjbJVYi62cYGaFaS-6VLoDV8n-lrtFipNRQq1MiUhIAxQu_4zEiFkDf-PDcxpbRFJLlO-BBwsTrtmBWoQ.webp?r=5b1",
+      "overview": "A lonely girl discovers a hidden garden where painted creatures come to life. As she befriends them, she learns that the garden is fading because the world has stopped believing in imagination. Beautiful animated film.",
+      "poster_path": "https://occ-0-6246-3647.1.nflxso.net/dnm/api/v6/0Qzqdxw-HG1AiOKLWWPsFOUDA2E/AAAABTpmpqGXZBik-Xf_XUP-lfiPPnqLeisV0zRRqcyu9EeavB0XzBYUxbFRQcEGshymvZKl-ODw00H4VoNhJxGkGt1-R085Oy04uFpK.webp?r=5b7",
+      "backdrop_path": "https://occ-0-6246-3647.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABbg3mzgQJC_IW8AgAtPhwaMyFDuqlR9WzcL8GOTZQrdlWq5BBZ849m4TTsiMPlQz2dQ8Ii5vounLbrm73ao8rcu7jdCbcMeozxzB.webp?r=631",
+      "release_date": "2024-07-05",
+      "vote_average": 9.0,
+      "runtime": 106,
+      "genre_ids": [
+        8,
+        10,
+        9
+      ],
+      "genres": [
+        {
+          "id": 8,
+          "name": "Animation"
+        },
+        {
+          "id": 10,
+          "name": "Fantasy"
+        },
+        {
+          "id": 9,
+          "name": "Adventure"
+        }
+      ],
+      "original_language": "JA",
+      "tagline": "Believe, and the colors return.",
+      "cast": [
+        {
+          "id": 1004,
+          "name": "Lina Chen",
+          "character": "Hana (voice)",
+          "profile_path": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=185&h=185&fit=crop"
+        },
+        {
+          "id": 1008,
+          "name": "Richard Moore",
+          "character": "Grandfather (voice)",
+          "profile_path": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=185&h=185&fit=crop"
+        }
+      ],
+      "similar": [
+        111,
+        110,
+        106
+      ]
+    },
+    {
+      "id": 117,
+      "title": "Dr. Romantic",
+      "title_logo" : "https://occ-0-6246-3647.1.nflxso.net/dnm/api/v6/2ptYsEYw_pb7wCAzK1M7E3ClXEI/AAAABdH2PlLuwsGUo6ebYxBZLkF6_v_uLZyM8qceAj4f8r2bCW7uB1BWw-MN4lyQeA1EpRCKOvZtfLZuemVjK-_R_8MI2ITOrmSIndCkHoSoAlo.webp?r=1dc",
+      "overview": "Four engineering students with zero interest in engineering accidentally build a dating app that goes viral on campus. Between exams, drama, and startup chaos, they learn what really matters in college life.",
+      "poster_path": "https://occ-0-6246-3647.1.nflxso.net/dnm/api/v6/0Qzqdxw-HG1AiOKLWWPsFOUDA2E/AAAABVUqPal0qH4gl8ONscFIX9otdVNaVgA0MwZ79A-xxqNasgYWojPpfW7KeYMmwLOzu2-wMWDRHuxvCojtobSbWAM7QiKTSI-kv_JW.webp?r=5be",
+      "backdrop_path": "https://occ-0-6246-3647.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABUssFzC5jH8FMGpFMCHTow11hrkm8RHxR88hlnh-NOGUus8vX3YrqWXdMPv3BTmBxJxvV-Vw_LObRkFJUlc3X-yzp3y4drd2gJTY.webp?r=d55",
+      "release_date": "2024-06-14",
+      "vote_average": 7.4,
+      "runtime": 122,
+      "genre_ids": [
+        2,
+        6,
+        3
+      ],
+      "genres": [
+        {
+          "id": 2,
+          "name": "Comedy"
+        },
+        {
+          "id": 6,
+          "name": "Romance"
+        },
+        {
+          "id": 3,
+          "name": "Drama"
+        }
+      ],
+      "original_language": "HI",
+      "tagline": "College mein kuch bhi ho sakta hai.",
+      "cast": [
+        {
+          "id": 1017,
+          "name": "Vikram Joshi",
+          "character": "Arjun",
+          "profile_path": "https://images.unsplash.com/photo-1521119989659-a83eee488004?w=185&h=185&fit=crop"
+        },
+        {
+          "id": 1018,
+          "name": "Sneha Verma",
+          "character": "Priya",
+          "profile_path": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=185&h=185&fit=crop"
+        },
+        {
+          "id": 1019,
+          "name": "Amit Trivedi",
+          "character": "Sunny",
+          "profile_path": "https://images.unsplash.com/photo-1463453091185-61582044d556?w=185&h=185&fit=crop"
+        },
+        {
+          "id": 1009,
+          "name": "Aisha Patel",
+          "character": "Meera",
+          "profile_path": "https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=185&h=185&fit=crop"
+        }
+      ],
+      "similar": [
+        108,
+        112,
+        103
+      ]
+    },
+    {
+      "id": 118,
+      "title": "Doctor Slump",
+      "title_logo" : "https://occ-0-6246-3647.1.nflxso.net/dnm/api/v6/tx1O544a9T7n8Z_G12qaboulQQE/AAAABcEcSdHtRc5nOja1SEGEOSjC2WbhlCl_Rpki47SrwZSRUkzokZOS5OV8OH7tXML4KpQwePK8F4oPBtglwj491XkDA8pXue1vfwj6zKWqFI4.webp?r=69f",
+      "overview": "In feudal Japan, a disgraced samurai seeks redemption by protecting a village from a warlord's army. Stunning sword choreography, honor-bound storytelling, and breathtaking cinematography.",
+      "poster_path": "https://occ-0-6246-3647.1.nflxso.net/dnm/api/v6/0Qzqdxw-HG1AiOKLWWPsFOUDA2E/AAAABR579s8CjCrhSagAN8rjk_EcF7r4j-Uz4Tv-V7F_JJXXmiIajO4LOnAKY20ON8FyNjPLt2r7xBX1JWFMbsm5XdjzEYkQXfLE8Tk0.jpg?r=d67",
+      "backdrop_path": "https://occ-0-6246-3647.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABWYfthk0QZzXGieZYLacSNFx2XYbi-KW2pF79R56U61RuWKc1jiToBXE8qr6Rc_XP4rP5of6iQU3moPd_5kztxxTvXrm6fn4aVNQ.webp?r=66e",
+      "release_date": "2024-09-27",
+      "vote_average": 8.8,
+      "runtime": 158,
+      "genre_ids": [
+        1,
+        3,
+        9
+      ],
+      "genres": [
+        {
+          "id": 1,
+          "name": "Action"
+        },
+        {
+          "id": 3,
+          "name": "Drama"
+        },
+        {
+          "id": 9,
+          "name": "Adventure"
+        }
+      ],
+      "original_language": "JA",
+      "tagline": "Honor is the sharpest blade.",
+      "cast": [
+        {
+          "id": 1001,
+          "name": "Arjun Mehta",
+          "character": "Ronin Takeshi",
+          "profile_path": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=185&h=185&fit=crop"
+        },
+        {
+          "id": 1004,
+          "name": "Lina Chen",
+          "character": "Lady Yuki",
+          "profile_path": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=185&h=185&fit=crop"
+        }
+      ],
+      "similar": [
+        101,
+        107,
+        110
+      ]
+    },
+    {
+      "id": 119,
+      "title": "Resident Playbook",
+      "title_logo" : "https://occ-0-6246-3647.1.nflxso.net/dnm/api/v6/tx1O544a9T7n8Z_G12qaboulQQE/AAAABZbIRIMaxBYgjrMvTN2CbGoUsvi2_Pnpnv3Mv7J7Vdz3maZ-jFUJcLkEUUIVjR7js7i3TJkyaPXHaNaHMbNm7mLQdIGQj_-a0i42ElewppI.webp?r=96b",
+      "overview": "A struggling stand-up comedian gets a chance at a reality show but must compete against his own best friend. A funny and emotional look at ambition, friendship, and the price of fame in the entertainment world.",
+      "poster_path": "https://occ-0-6246-3647.1.nflxso.net/dnm/api/v6/0Qzqdxw-HG1AiOKLWWPsFOUDA2E/AAAABZkTM2ZeUOSJsOidoIEtDEUPxFN2j0SikEVlOirWZ6P1CLz5oU-8IglpLjk9wyvB5IpJXYijjrMvpF7gEL4Xw1Vf3xLpy6kBvQA3.jpg?r=5e2",
+      "backdrop_path": "https://occ-0-6246-3647.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABXRuJeLDTk7i6V6oKxln7sZ4Qlbxu7_ro1AVhLaM8Z7llV68VG4lfrOqVg4oLNIKl6aqxdezLHoRWCXGhc8dPW-WXNksP3_pbuPo.webp?r=1f6",
+      "release_date": "2024-05-03",
+      "vote_average": 7.7,
+      "runtime": 110,
+      "genre_ids": [
+        2,
+        3
+      ],
+      "genres": [
+        {
+          "id": 2,
+          "name": "Comedy"
+        },
+        {
+          "id": 3,
+          "name": "Drama"
+        }
+      ],
+      "original_language": "EN",
+      "tagline": "The funniest battles aren't on stage.",
+      "cast": [
+        {
+          "id": 1008,
+          "name": "Richard Moore",
+          "character": "Danny Blake",
+          "profile_path": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=185&h=185&fit=crop"
+        },
+        {
+          "id": 1016,
+          "name": "Andre Williams",
+          "character": "Marcus Cole",
+          "profile_path": "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=185&h=185&fit=crop"
+        }
+      ],
+      "similar": [
+        103,
+        108,
+        117
+      ]
+    },
+    {
+      "id": 120,
+      "title": "Queen of Tears",
+      "title_logo" : "https://occ-0-6246-3647.1.nflxso.net/dnm/api/v6/tx1O544a9T7n8Z_G12qaboulQQE/AAAABS4r4Rq6BSxlBqJNNvTN9hGOBZ-_C-FDrOLy8MdeYlUJeZ5wTT1X0H1B6Pq1AELLMrIY_kGa3-DHFApvujtStLUG_lPxNzCI-LEiqec2Zec.webp?r=20a", 
+      "overview": "Residents of an apartment building discover a 13th floor that shouldn't exist. Those who visit it start losing their memories. One by one they forget who they are, and the floor keeps growing.",
+      "poster_path": "https://occ-0-6246-3647.1.nflxso.net/dnm/api/v6/0Qzqdxw-HG1AiOKLWWPsFOUDA2E/AAAABblYvkKUJXYK5bvnreSd3SeVF3ru2-uiU7gq_K3TZZE15Q2dSDfx_FeB4DJmYO4rEB9ub8J1ISP1NZ50IHvhl_qf_GO_s6hDQ2Ep.jpg?r=d05",
+      "backdrop_path": "https://occ-0-6246-3647.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABfjfg-pzNor3WJk91Yl4ZdHa-1bV2hROzaS44n4M8KvgzjOI-2AXTQinwR8y-mlxZoxhE9yzHxB_HN_guWzQvhcKAJPHODs4r-tJ.webp?r=fde",
+      "release_date": "2024-10-18",
+      "vote_average": 7.8,
+      "runtime": 124,
+      "genre_ids": [
+        4,
+        7,
+        5
+      ],
+      "genres": [
+        {
+          "id": 4,
+          "name": "Horror"
+        },
+        {
+          "id": 7,
+          "name": "Thriller"
+        },
+        {
+          "id": 5,
+          "name": "Sci-Fi"
+        }
+      ],
+      "original_language": "EN",
+      "tagline": "Forget everything. That's the point.",
+      "cast": [
+        {
+          "id": 1010,
+          "name": "Sarah Lin",
+          "character": "Dr. Mia Chen",
+          "profile_path": "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=185&h=185&fit=crop"
+        },
+        {
+          "id": 1011,
+          "name": "David Cruz",
+          "character": "Jake Morrison",
+          "profile_path": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=185&h=185&fit=crop"
+        },
+        {
+          "id": 1020,
+          "name": "Viktor Alexei",
+          "character": "The Landlord",
+          "profile_path": "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=185&h=185&fit=crop"
+        }
+      ],
+      "similar": [
+        104,
+        109,
+        114
+      ]
+    }
+  ]
+}
